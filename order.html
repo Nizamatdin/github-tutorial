@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Qanlikol Patir Lavash — Order</title>
+    <meta name="description" content="Order patir lavash online for pickup or delivery.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🥖</text></svg>">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark">🥖</span>
+          <span class="brand-name">Qanlikol Patir Lavash</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+          </button>
+          <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/menu.html">Menu</a></li>
+            <li><a href="/index.html#story">Our Story</a></li>
+            <li><a href="/index.html#offers">Offers</a></li>
+            <li><a href="/index.html#reviews">Reviews</a></li>
+            <li><a href="/index.html#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-accent header-cta" href="/order.html">Order Now</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="sub-hero">
+        <div class="container">
+          <h1>Place Your Order</h1>
+          <p class="muted">Freshly baked and delivered with care.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container order-grid">
+          <form id="orderForm" class="order-form" novalidate>
+            <h2 class="section-title">Your Selection</h2>
+            <fieldset class="form-fieldset">
+              <legend>Choose Patir Lavash</legend>
+              <label class="option">
+                <input type="radio" name="item" value="classic" data-price="10000" checked />
+                <span>Patir Lavash — 10,000 UZS</span>
+              </label>
+              <label class="option">
+                <input type="radio" name="item" value="cheese" data-price="14000" />
+                <span>Patir Lavash — 14,000 UZS</span>
+              </label>
+              <label class="option">
+                <input type="radio" name="item" value="premium" data-price="17000" />
+                <span>Patir Lavash — 17,000 UZS</span>
+              </label>
+            </fieldset>
+
+            <div class="form-row">
+              <label for="qty">Quantity</label>
+              <input id="qty" name="qty" type="number" min="1" value="1" required />
+            </div>
+
+            <h2 class="section-title">Contact & Delivery</h2>
+            <div class="form-row">
+              <label for="fullName">Full Name</label>
+              <input id="fullName" name="fullName" type="text" placeholder="Your full name" required />
+            </div>
+            <div class="form-row">
+              <label for="phone">Phone Number</label>
+              <input id="phone" name="phone" type="tel" placeholder="+998 .. .. .." required />
+            </div>
+            <div class="form-row">
+              <label for="address">Address</label>
+              <input id="address" name="address" type="text" placeholder="Street, house, apartment" required />
+            </div>
+            <div class="form-row">
+              <label for="time">Preferred Time</label>
+              <input id="time" name="time" type="time" />
+            </div>
+
+            <div class="form-row">
+              <label for="notes">Notes</label>
+              <textarea id="notes" name="notes" rows="3" placeholder="Any special instructions?"></textarea>
+            </div>
+
+            <fieldset class="form-fieldset">
+              <legend>Payment</legend>
+              <label class="option">
+                <input type="radio" name="payment" value="cash" checked />
+                <span>Cash on delivery</span>
+              </label>
+              <label class="option">
+                <input type="radio" name="payment" value="card" />
+                <span>Card</span>
+              </label>
+            </fieldset>
+
+            <div class="order-summary">
+              <div>Subtotal: <strong><span id="subtotal">10,000</span> UZS</strong></div>
+              <div>Delivery: <strong><span id="delivery">5,000</span> UZS</strong> <span class="muted">(free over 50,000)</span></div>
+              <div class="total">Total: <strong><span id="total">15,000</span> UZS</strong></div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg">Place Order</button>
+            <div class="muted">By placing an order you agree to our service terms.</div>
+          </form>
+
+          <aside class="order-aside">
+            <div class="aside-card">
+              <img src="https://source.unsplash.com/900x700/?flatbread,bread&sig=21" alt="Patir Lavash" />
+              <div class="aside-body">
+                <h3>Fresh from the oven</h3>
+                <p>Baked throughout the day for peak freshness. We seal in warmth so your patir arrives perfect.</p>
+                <a class="btn btn-ghost" href="/menu.html">Back to Menu</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <div class="brand-mark">🥖</div>
+          <div>
+            <div class="brand-name">Qanlikol Patir Lavash</div>
+            <div class="muted">Authentic patir lavash since 2024</div>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="/menu.html">Menu</a>
+          <a href="/index.html#offers">Offers</a>
+          <a href="/index.html#reviews">Reviews</a>
+          <a href="/index.html#contact">Contact</a>
+        </div>
+        <div class="footer-meta muted">© <span id="year"></span> Qanlikol Patir Lavash. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="/assets/js/main.js"></script>
+  </body>
+</html>
