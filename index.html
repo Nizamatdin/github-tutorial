@@ -1,11 +1,264 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-  Hello  
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Qanlikol Patir Lavash — Home</title>
+    <meta name="description" content="Qanlikol Patir Lavash — authentic, oven-baked patir lavash. Order online for pickup or delivery.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🥖</text></svg>">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark">🥖</span>
+          <span class="brand-name">Qanlikol Patir Lavash</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+          </button>
+          <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/menu.html">Menu</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#offers">Offers</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-accent header-cta" href="/order.html">Order Now</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" role="banner" aria-label="Welcome">
+        <div class="hero-bg" style="background-image:url('https://source.unsplash.com/1600x900/?lavash,flatbread,bread,oven');"></div>
+        <div class="container hero-content">
+          <h1 class="hero-title">Oven-Baked Perfection</h1>
+          <p class="hero-subtitle">Handcrafted patir lavash, baked fresh in Qanlikol. Taste the warmth, the crisp, the tradition.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="/menu.html">View Menu</a>
+            <a class="btn btn-ghost" href="/order.html">Order Now</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="story" class="section section-split">
+        <div class="container split">
+          <div class="split-media reveal">
+            <img src="https://source.unsplash.com/900x900/?tandoor,uzbek,bread,oven" alt="Traditional oven baking" loading="lazy" />
+          </div>
+          <div class="split-content reveal">
+            <h2 class="section-title">Our Story</h2>
+            <p>
+              From the heart of Qanlikol, we craft patir lavash with time-honored techniques and the finest local ingredients. Each loaf is hand-shaped and baked against the walls of a roaring oven, creating layers of crisp edges and pillowy softness within.
+            </p>
+            <p>
+              Whether you crave a classic patir, a rich cheese-filled layer, or our premium feast, we’re here to bring comfort and joy in every bite.
+            </p>
+            <a class="btn btn-secondary" href="/menu.html">Explore the Menu</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-highlight" aria-labelledby="menu-highlights">
+        <div class="container">
+          <div class="section-intro">
+            <h2 id="menu-highlights" class="section-title">Signature Patir Lavash</h2>
+            <p class="section-subtitle">Simple, honest, unforgettable.</p>
+          </div>
+          <div class="grid cards-3">
+            <article class="card reveal">
+              <div class="card-media">
+                <img src="https://source.unsplash.com/800x600/?flatbread,bread&sig=1" alt="Classic Patir Lavash" loading="lazy" />
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Patir Lavash</h3>
+                <p class="card-text">Classic patir lavash—golden crust, soft center, a perfect everyday companion.</p>
+                <div class="price">10,000 UZS</div>
+                <a class="btn btn-primary" href="/order.html?item=classic">Order Now</a>
+              </div>
+            </article>
+            <article class="card reveal">
+              <div class="card-media">
+                <img src="https://source.unsplash.com/800x600/?flatbread,cheese,bread&sig=2" alt="Cheese Patir Lavash" loading="lazy" />
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Patir Lavash</h3>
+                <p class="card-text">Layers of melty cheese tucked into tender lavash for a richer bite.</p>
+                <div class="price">14,000 UZS</div>
+                <a class="btn btn-primary" href="/order.html?item=cheese">Order Now</a>
+              </div>
+            </article>
+            <article class="card reveal">
+              <div class="card-media">
+                <img src="https://source.unsplash.com/800x600/?flatbread,meat,bread&sig=3" alt="Premium Patir Lavash" loading="lazy" />
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Patir Lavash</h3>
+                <p class="card-text">Our premium patir: generous layers and extra crisp edges—pure indulgence.</p>
+                <div class="price">17,000 UZS</div>
+                <a class="btn btn-primary" href="/order.html?item=premium">Order Now</a>
+              </div>
+            </article>
+          </div>
+          <div class="center mt-lg">
+            <a class="btn btn-ghost" href="/menu.html">See Full Menu</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="offers" class="section">
+        <div class="container">
+          <div class="section-intro">
+            <h2 class="section-title">Special Offers</h2>
+            <p class="section-subtitle">Limited time deals crafted for you.</p>
+          </div>
+          <div class="grid cards-3">
+            <article class="card offer-card reveal">
+              <div class="offer-badge">-10%</div>
+              <div class="card-media">
+                <img src="https://source.unsplash.com/800x600/?bread,oven&sig=4" alt="Freshly baked bread" loading="lazy" />
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Double Delight</h3>
+                <p class="card-text">Buy any 2 patir lavash, get 10% off. Perfect for sharing.</p>
+              </div>
+            </article>
+            <article class="card offer-card reveal">
+              <div class="offer-badge">FREE</div>
+              <div class="card-media">
+                <img src="https://source.unsplash.com/800x600/?delivery,food&sig=5" alt="Delivery" loading="lazy" />
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Free Delivery</h3>
+                <p class="card-text">Complimentary delivery on orders over 50,000 UZS within city limits.</p>
+              </div>
+            </article>
+            <article class="card offer-card reveal">
+              <div class="offer-badge">NEW</div>
+              <div class="card-media">
+                <img src="https://source.unsplash.com/800x600/?bakery,flour&sig=6" alt="Bakery" loading="lazy" />
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Morning Special</h3>
+                <p class="card-text">Early bird? Enjoy a free tea with any patir before 11 AM.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="reviews" class="section section-dark" aria-labelledby="reviews-title">
+        <div class="container">
+          <div class="section-intro">
+            <h2 id="reviews-title" class="section-title">Customer Reviews</h2>
+            <p class="section-subtitle">What our guests are saying</p>
+          </div>
+          <div class="reviews scroller">
+            <article class="review reveal">
+              <div class="review-header">
+                <img class="avatar" src="https://source.unsplash.com/100x100/?portrait&sig=7" alt="Customer" />
+                <div>
+                  <div class="review-name">Dilshod</div>
+                  <div class="review-rating" aria-label="5 out of 5 stars">★★★★★</div>
+                </div>
+              </div>
+              <p class="review-text">The best patir lavash in town. Crispy edges and a soft heart—just like home.</p>
+            </article>
+            <article class="review reveal">
+              <div class="review-header">
+                <img class="avatar" src="https://source.unsplash.com/100x100/?portrait&sig=8" alt="Customer" />
+                <div>
+                  <div class="review-name">Madina</div>
+                  <div class="review-rating" aria-label="5 out of 5 stars">★★★★★</div>
+                </div>
+              </div>
+              <p class="review-text">Cheese patir is my favorite—rich, melty, and so fresh!</p>
+            </article>
+            <article class="review reveal">
+              <div class="review-header">
+                <img class="avatar" src="https://source.unsplash.com/100x100/?portrait&sig=9" alt="Customer" />
+                <div>
+                  <div class="review-name">Bekzod</div>
+                  <div class="review-rating" aria-label="5 out of 5 stars">★★★★★</div>
+                </div>
+              </div>
+              <p class="review-text">Friendly service and fast delivery. Premium patir is a must-try.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container contact-grid">
+          <div>
+            <h2 class="section-title">Contact Us</h2>
+            <p class="muted">We’d love to hear from you. Call, message, or visit.</p>
+            <div class="contact-cards">
+              <div class="contact-card">
+                <div class="contact-label">Phone</div>
+                <a href="tel:+998900000000">+998 90 000 00 00</a>
+              </div>
+              <div class="contact-card">
+                <div class="contact-label">Address</div>
+                <address>Qanlikol, Karakalpakstan</address>
+              </div>
+              <div class="contact-card">
+                <div class="contact-label">Hours</div>
+                <div>Mon–Sun: 8:00 – 22:00</div>
+              </div>
+            </div>
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="Your name" required />
+              </div>
+              <div class="form-row">
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" placeholder="Your phone" required />
+              </div>
+              <div class="form-row">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="How can we help?" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <div class="form-note muted">We typically respond within an hour.</div>
+            </form>
+          </div>
+          <div class="map-wrap">
+            <iframe class="map" title="Map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24164.285!2d59.0!3d43.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sQanlikol!5e0!3m2!1sen!2suz!4v1610000000000" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <div class="brand-mark">🥖</div>
+          <div>
+            <div class="brand-name">Qanlikol Patir Lavash</div>
+            <div class="muted">Authentic patir lavash since 2024</div>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="/menu.html">Menu</a>
+          <a href="#offers">Offers</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-meta muted">© <span id="year"></span> Qanlikol Patir Lavash. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="/assets/js/main.js"></script>
+  </body>
 </html>
